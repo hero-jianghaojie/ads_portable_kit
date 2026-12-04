@@ -1,0 +1,5 @@
+To import into another AI environment:
+1. Read ads_topics.json; select entries whose scope/tags match your current project.
+2. Convert selected entries into that AI's own memory/knowledge format.
+3. Re-verify every path and number against the actual workspace before acting on it.
+4. Do not copy the raw source session IDs or timestamps (already stripped).

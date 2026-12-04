@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.bak
+*.log
+*.tmp
+_undo/
+.plan-mode/
